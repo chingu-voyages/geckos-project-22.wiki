@@ -1,7 +1,8 @@
 # Overall Goal and Expectations
 
-*Goal:* Our team goal is to build a Stay-In-Touch Reminder and help each other to learn. 
-*Expectation:* Our expectation is that we have two short meetings per week. Meetings will be used to discuss our individual progress, answer any questions, and talk about upcoming deadlines.
+**Goal:** Our team goal is to build a Stay-In-Touch Reminder and help each other to learn. 
+
+**Expectation:** Our expectation is that we have two short meetings per week. Meetings will be used to discuss our individual progress, answer any questions, and talk about upcoming deadlines.
 
 ## Specific Goal
 
