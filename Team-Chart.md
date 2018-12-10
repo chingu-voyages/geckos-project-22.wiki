@@ -68,9 +68,9 @@ Summary: `master` -> `dev` -> `own feature/bug`
 * After writing your code, go over it line by line and ask yourself, if a beginner could read it
 
 ### HTML / CSS
-* Large sections are separated with a comment formatted like this: <!--SECTION NAME, BUILT BY NAME-->
-* Class names are simple and short. Long class names are formatted like this: <div class="long-class-name"></div>
-* No <style> tag in the HTML file
+* Large sections are separated with a comment formatted like this: `<!--SECTION NAME, BUILT BY NAME-->`
+* Class names are simple and short. Long class names are formatted like this: `<div class="long-class-name"></div>`
+* No `<style>` tag in the HTML file
 * No scripts in the HTML file
 * Id selectors: never for CSS styles, only for the `root` element where the React app lives
 * Class selectors: are used for CSS styles and JS ([CSS Selector Specifity](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity))
