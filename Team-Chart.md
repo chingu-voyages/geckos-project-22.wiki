@@ -74,6 +74,7 @@ Summary: `master` -> `dev` -> `own feature/bug`
 * No scripts in the HTML file
 * Id selectors: never for CSS styles, only for the `root` element where the React app lives
 * Class selectors: are used for CSS styles and JS ([CSS Selector Specifity](https://developer.mozilla.org/en-US/docs/Web/CSS/Specificity))
+* Styling in React: tbd (CSS files? Inline Styles? CSS-in-JS?)
 
 ### JavaScript / React
 * Make your code as human-readable as possible
