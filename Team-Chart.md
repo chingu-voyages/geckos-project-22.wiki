@@ -14,8 +14,13 @@ Work together, support one another, and learn from one another to finish our pro
 ## Team Members
 
 
-Team Member 	Roles/Responsibilities
-<member name> 	<role>, <responsibility>, .
+|   Team Member | Responsibilities |
+| ------------- | ---------------- |
+| niamurrell    | Front End        |
+| Bogori        | tba              |
+| miku86        | Project Manager  |
+
+
 
 ## Process
 
