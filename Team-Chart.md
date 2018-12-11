@@ -8,6 +8,34 @@
 
 We create a functionally & responsive Web Application that reminds us to stay in touch with other people.
 
+## MVP & Features
+
+### Version 1: (Basic Features)
+**Layout:**
+- [ ] Sidebar with two Icons: Home, Contacts (always visible)
+- [ ] Main View: Home or Contacts depends on User's Icon Click
+  - [ ] Home View: shows current queue
+  - [ ] Contacts View: shows saved contacts
+
+**User Stories:**
+- [ ] can add an element to the queue (Home View)
+- [ ] can delete an element from the queue (Home View)
+- [ ] can change the order of the queue (Home View)
+- [ ] can add a contact (Contact View)
+- [ ] can delete a contact (Contact View)
+- [ ] can edit a contact (Contact View)
+- [ ] can add an element to the queue from a clicked contact (Contact View)
+- [ ] can see his/her queue/contacts after reloading the site
+
+### Version 2: (Add Ons)
+**Layout:**
+
+**User Stories:**
+- [ ] can tag contacts by category (business, personal, etc.)
+
+
+
+
 ## Vision
 
 Work together, support one another, and learn from one another to finish our project.
