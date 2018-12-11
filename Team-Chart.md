@@ -89,6 +89,8 @@ We use Waffle to keep track of the overall project.
 
 Summary: `master` -> `dev` -> `own feature/bug`
 
+[In-depth explanation](https://github.com/Chingu-cohorts/voyage-wiki/wiki/ProjSetup-Git-Workflow)
+
 ## Coding Standards
 
 ### General
