@@ -124,3 +124,5 @@ Summary: `master` -> `dev` -> `own feature/bug`
   * DO: `function calcSum(){...}; function sendSum(){...}; function printSum(){...};`
   * HINT: if the name of the function could have an `And` in it, review it
 
+
+[Source](https://github.com/chingu-voyage3/toucans-06/wiki/Code-Standards,-Process,-Visions,-and-Goals)
